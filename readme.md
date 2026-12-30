@@ -70,10 +70,10 @@
 **下载链接**：[https://dl.google.com/release2/chrome/nhb7lx63bgce44rxermo4nogeu_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/nhb7lx63bgce44rxermo4nogeu_162.0.8222.0/162.0.8222.0_chrome_installer_uncompressed.exe)  
 
 ## win canary x86
-**最新版本**：162.0.8247.0  
-**文件大小**：426.31 MB  
-**校验值（Sha256）**：0fb52f9fc428c7de1badcf946f62c6afd631bca5009b87d6ffe3b747391bbafe  
-**下载链接**：[https://dl.google.com/release2/chrome/nspiucecax5b7jy5trscifyuyq_162.0.8247.0/162.0.8247.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/nspiucecax5b7jy5trscifyuyq_162.0.8247.0/162.0.8247.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8247.1  
+**文件大小**：602.41 MB  
+**校验值（Sha256）**：dc08c19fad8d8c52d6af5bdae000dafde59cc964fb3e572b4243fd4aa2f03655  
+**下载链接**：[https://dl.google.com/release2/chrome/ddlnnsacxbv2nvqbogtoxlxsem_162.0.8247.1/162.0.8247.1_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/ddlnnsacxbv2nvqbogtoxlxsem_162.0.8247.1/162.0.8247.1_chrome_installer_uncompressed.exe)  
 
 ## win canary x64
 **最新版本**：162.0.8247.0  
@@ -82,8 +82,8 @@
 **下载链接**：[https://dl.google.com/release2/chrome/ac5kgq53lvvncxuvbcrmlgp32dcq_162.0.8247.0/162.0.8247.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/ac5kgq53lvvncxuvbcrmlgp32dcq_162.0.8247.0/162.0.8247.0_chrome_installer_uncompressed.exe)  
 
 ## win canary arm64
-**最新版本**：162.0.8247.0  
-**文件大小**：694.7 MB  
-**校验值（Sha256）**：9fb1ad9ffacbf12ce709e2d5f11af1cefcf022d0a162a550e2105d123943bf9f  
-**下载链接**：[https://dl.google.com/release2/chrome/dgcge5j4l3432n7ow4r6cl4xce_162.0.8247.0/162.0.8247.0_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/dgcge5j4l3432n7ow4r6cl4xce_162.0.8247.0/162.0.8247.0_chrome_installer_uncompressed.exe)  
+**最新版本**：162.0.8247.1  
+**文件大小**：995.49 MB  
+**校验值（Sha256）**：00c781de7fa5114bfc295be3418ee219af48f7edfe8e1dbc7e2f1b395318cf4c  
+**下载链接**：[https://dl.google.com/release2/chrome/acmqedmprkadxvaovigphlequgsq_162.0.8247.1/162.0.8247.1_chrome_installer_uncompressed.exe](https://dl.google.com/release2/chrome/acmqedmprkadxvaovigphlequgsq_162.0.8247.1/162.0.8247.1_chrome_installer_uncompressed.exe)  
 
